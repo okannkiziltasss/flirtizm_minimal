@@ -1,0 +1,43 @@
+{
+  "categories": [
+    {
+      "id": "flort",
+      "title": "Flört",
+      "icon": "chat_bubble",
+      "color": "#FF7A5C",
+      "questions": [
+        "İlk mesajda ne yazarsın?",
+        "Hoşlandığını nasıl belli edersin?",
+        "İlk buluşmada en çok neye dikkat edersin?",
+        "Sence ideal flört süresi kaç gün?",
+        "Sana en çekici gelen özellik nedir?"
+      ]
+    },
+    {
+      "id": "eglenceli",
+      "title": "Eğlenceli",
+      "icon": "party",
+      "color": "#35C2B3",
+      "questions": [
+        "En saçma alışkanlığın ne?",
+        "Bir günlüğüne görünmez olsan ne yapardın?",
+        "Hayatında yaptığın en komik şey neydi?",
+        "En çok güldüğün dizi/film hangisi?",
+        "Şu an bir süper gücün olsa ne seçerdin?"
+      ]
+    },
+    {
+      "id": "romantik",
+      "title": "Romantik",
+      "icon": "favorite",
+      "color": "#FF4D8D",
+      "questions": [
+        "Senin için aşk ne demek?",
+        "Hayalindeki buluşma nasıl olur?",
+        "Birine aşık olduğunu ne zaman anlarsın?",
+        "Romantik bir sürpriz yapar mısın?",
+        "İlişkide en önemli şey sence ne?"
+      ]
+    }
+  ]
+}
